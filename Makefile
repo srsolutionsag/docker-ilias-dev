@@ -11,7 +11,8 @@ IMAGES = \
 	11/php8.3-apache \
 	11/php8.4-apache \
 	12-beta/php8.4-apache \
-	12-beta/php8.5-apache
+	12-beta/php8.5-apache \
+	13-alpha/php8.5-apache
 
 LATEST = 11/php8.4-apache
 
